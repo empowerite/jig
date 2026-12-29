@@ -26,7 +26,7 @@ The record behind every accepted decision, and the index of the RFCs themselves.
   defines every word NNN uses. The charter is exempt, since naming the parts is its job, and so is an example, since
   it decides nothing.
 
-The writing rules in [CLAUDE.md](../../CLAUDE.md) apply to pages and RFCs alike: plain sentences, lists where the
+The writing rules in [AGENTS.md](../../AGENTS.md) apply to pages and RFCs alike: plain sentences, lists where the
 content is a list, a blank line after every block.
 
 ## Index
